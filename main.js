@@ -12,6 +12,6 @@ const novoContato = {
     "cidade": "Cotia"
 }
 //console.log(await getContatos())
-//console.log(await postContato(novoContato))
+console.log(await postContato(novoContato))
 //console.log(await putContato(14, novoContato))
-console.log(await deleteContato(26))
+//console.log(await deleteContato(26))

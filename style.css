@@ -3,3 +3,98 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1{
+    background-color: rgb(255, 221, 83);
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.container{
+    width: 80vw;
+    height: 70vh;
+    /* background-color: rgb(73, 121, 105); */
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.292);
+    
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.caixaCadBut button{
+    margin: 20px;
+    background-color: hsl(240, 71%, 64%);
+    height: 6vh;
+    width: 8vw;
+    border: 0px;
+    color:white;
+    font-size: large;
+}
+
+.lista{
+    /* background-color: bisque; */
+    margin-top: 1vh;
+    justify-content: center;
+
+}
+
+table {
+    border-collapse: collapse;
+    letter-spacing: 1px;
+    font-size: 0.8rem;
+    margin: auto;
+}
+
+th {
+    border: 2px solid rgb(255, 255, 255);
+    padding: 2vh 6vw;
+    background-color: rgb(255, 221, 83);
+    font-size: large;
+}
+
+td {
+
+    padding: 3vh, 6vw;
+    height: 5vh;
+    font-size: medium;
+}
+
+.tdButton{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+#btnExcluir{
+    background-color: hsl(0, 78%, 60%);
+    height: 4vh;
+    width: 6vw;
+    border: 0px;
+    color:white;
+    font-size: larges;
+}
+
+#btnEditar{
+    background-color: hsl(139, 83%, 59%);
+    height: 4vh;
+    width: 6vw;
+    border: 0px;
+    color:white;
+    font-size: larges;
+}
